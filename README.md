@@ -1,6 +1,6 @@
 # Sub String Challenge from The Odin Project Site
 
-[Challenge link](https://www.theodinproject.com/lessons/ruby-caesar-cipher](https://www.theodinproject.com/lessons/ruby-sub-strings)
+[Challenge link](https://www.theodinproject.com/lessons/ruby-sub-strings)
 
 ## Statement of the Challenge
 
